@@ -2,17 +2,22 @@ package pj1.util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
+import java.sql.SQLException;
 
 public class Connexio {
-public static void main (String[] args) {
-    String url = "jdbc:mysql://localhost:3306/pj1";
-    String user = "root";
-    String password = "";
+    private static final String URL = "jdbc:mysql://localhost:3306/pj1";
+    private static final String USER = "root";
+    private static final String PASSWORD = "";
 
-    try (Connection conn = DriverManager.getConnection(url, user, password)) {
-        System.out.println("Conexió establerta correctament.");
-    } catch (Exception e) {
-        System.out.println("Error en establir la connexió: " + e.getMessage());
+    public static Connection getConnection() throws SQLException {
+        return DriverManager.getConnection(URL, USER, PASSWORD);
     }
-}    
+
+    public static void main(String[] args) {
+        try (Connection conn = getConnection()) {
+            System.out.println("Connexió establerta correctament.");
+        } catch (SQLException e) {
+            System.out.println("Error en establir la connexió: " + e.getMessage());
+        }
+    }
 }

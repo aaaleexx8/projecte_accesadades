@@ -1,0 +1,12 @@
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/App.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/DAO/ClientDAO.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/DAO/ComandaDAO.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/DAO/ConsultesDAO.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/DAO/DescompteDAO.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/DAO/ProducteDAO.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/model/Client.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/model/Comanda.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/model/Descompte.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/model/LiniaComanda.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/model/Producte.java
+/home/usuari-mati/DAM2A/Accès a Dades/Projecte1/src/main/java/pj1/util/Connexio.java

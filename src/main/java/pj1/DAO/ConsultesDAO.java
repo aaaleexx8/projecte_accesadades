@@ -1,10 +1,14 @@
 package pj1.DAO;
 
-import pj1.util.Connexio;
-import pj1.model.Producte;
+import java.sql.Connection;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+import java.util.ArrayList;
+import java.util.List;
 
-import java.sql.*;
-import java.util.*;
+import pj1.model.Producte;
+import pj1.util.Connexio;
 
 public class ConsultesDAO {
     
@@ -29,6 +33,7 @@ public class ConsultesDAO {
             } catch (SQLException e) {
                 e.printStackTrace();
             }
-    }
+            return llista;
     }
 }
+

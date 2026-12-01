@@ -4,13 +4,13 @@ public class Descompte{
 private int id;
 private String nom;
 private double preu;
-private int estoc;
+private int stock;
 
-public Descompte(int id, String nom, double preu, int estoc) {
+public Descompte(int id, String nom, double preu, int stock) {
     this.id = id;
     this.nom = nom;
     this.preu = preu;
-    this.estoc = estoc;
+    this.stock = stock;
     
 }
 
@@ -26,8 +26,8 @@ public double getPreu() {
     return preu;
 }
 
-public int getEstoc() {
-    return estoc;
+public int getStock() {
+    return stock;
 }
 
 public void setId(int id) {
@@ -42,8 +42,8 @@ public void setPreu(double preu) {
     this.preu = preu;
 }
 
-public void setEstoc(int estoc) {
-    this.estoc = estoc;
+public void setStock(int stock) {
+    this.stock = stock;
 }
 
 }
