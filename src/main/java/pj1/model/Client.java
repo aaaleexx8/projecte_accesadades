@@ -1,48 +1,43 @@
 package pj1.model;
 
 public class Client{
-private int id;
-private String nom;
-private double preu;
-private int stock;
+    
+    private int id;
+    private String nom;
+    private String cognom;
+    private String correu;
 
-public Client(int id, String nom, double preu, int stock) {
-    this.id = id;
-    this.nom = nom;
-    this.preu = preu;
-    this.stock = stock;
+    public Client(int id, String nom, String correu) {
+        this.id = id;
+        this.nom = nom;
+        this.correu = correu;
+    }
+
+    public int getId() {
+        return id;
+    }
+    public void setId(int id) {
+        this.id = id;
+    }
+    public String getNom() {
+        return nom;
+    }
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+    public String getCognom() {
+        return cognom;
+    }
+    public void setCognom(String cognom) {
+        this.cognom = cognom;
+    }
+    public String getCorreu() {
+        return correu;
+    }
+    public void setCorreu(String correu) {
+        this.correu = correu;
+    }
 }
 
-public int getId() {
-    return id;
-}
 
-public String getNom() {
-    return nom;
-}
 
-public double getPreu() {
-    return preu;
-}
-
-public int getStock() {
-    return stock;
-}
-
-public void setId(int id) {
-    this.id = id;
-}
-
-public void setNom(String nom) {
-    this.nom = nom;
-}
-
-public void setPreu(double preu) {
-    this.preu = preu;
-}
-
-public void setStock(int stock) {
-    this.stock = stock;
-}
-
-}

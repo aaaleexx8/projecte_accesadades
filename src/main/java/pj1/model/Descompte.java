@@ -1,49 +1,49 @@
 package pj1.model;
 
-public class Descompte{
-private int id;
-private String nom;
-private double preu;
-private int stock;
+public class Descompte {
+    private int id;
+    private int producteId;
+    private String tipus; 
+    private double valor;
 
-public Descompte(int id, String nom, double preu, int stock) {
-    this.id = id;
-    this.nom = nom;
-    this.preu = preu;
-    this.stock = stock;
+    public Descompte(int id, int producteId, String tipus, double valor) {
+        this.id = id;
+        this.producteId = producteId;
+        this.tipus = tipus;
+        this.valor = valor;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public int getProducteId() {
+        return producteId;
+    }
+
+    public void setProducteId(int producteId) {
+        this.producteId = producteId;
+    }
+
+    public String getTipus() {
+        return tipus;
+    }
+
+    public void setTipus(String tipus) {
+        this.tipus = tipus;
+    }
+
+    public double getValor() {
+        return valor;
+    }
+
+    public void setValor(double valor) {
+        this.valor = valor;
+    }
+
     
-}
-
-public int getId() {
-    return id;
-}
-
-public String getNom() {
-    return nom;
-}
-
-public double getPreu() {
-    return preu;
-}
-
-public int getStock() {
-    return stock;
-}
-
-public void setId(int id) {
-    this.id = id;
-}
-
-public void setNom(String nom) {
-    this.nom = nom;
-}
-
-public void setPreu(double preu) {
-    this.preu = preu;
-}
-
-public void setStock(int stock) {
-    this.stock = stock;
-}
-
 }

@@ -1,48 +1,52 @@
 package pj1.model;
 
-public class Comanda{
-private int id;
-private String nom;
-private double preu;
-private int stock;
+import java.sql.Timestamp;
 
-public Comanda(int id, String nom, double preu, int stock) {
-    this.id = id;
-    this.nom = nom;
-    this.preu = preu;
-    this.stock = stock;
-}
+public class Comanda {
+    private int id;
+    private int clientId;
+    private Timestamp data;
+    private double total;
 
-public int getId() {
-    return id;
-}
+    public Comanda() {
+    }
 
-public String getNom() {
-    return nom;
-}
+    public Comanda(int id, int clientId, Timestamp data, double total) {
+        this.id = id;
+        this.clientId = clientId;
+        this.data = data;
+        this.total = total;
+    }
 
-public double getPreu() {
-    return preu;
-}
+    public int getId() {
+        return id;
+    }
 
-public int getStock() {
-    return stock;
-}
+    public void setId(int id) {
+        this.id = id;
+    }
 
-public void setId(int id) {
-    this.id = id;
-}
+    public int getClientId() {
+        return clientId;
+    }
 
-public void setNom(String nom) {
-    this.nom = nom;
-}
+    public void setClientId(int clientId) {
+        this.clientId = clientId;
+    }
 
-public void setPreu(double preu) {
-    this.preu = preu;
-}
+    public Timestamp getData() {
+        return data;
+    }
 
-public void setStock(int stock) {
-    this.stock = stock;
-}
+    public void setData(Timestamp data) {
+        this.data = data;
+    }
 
+    public double getTotal() {
+        return total;
+    }
+
+    public void setTotal(double total) {
+        this.total = total;
+    }
 }

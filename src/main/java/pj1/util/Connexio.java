@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class Connexio {
-    private static final String URL = "jdbc:mysql://localhost:3306/pj1";
+    private static final String URL = "jdbc:mysql://localhost:3306/botiga";
     private static final String USER = "root";
     private static final String PASSWORD = "";
 

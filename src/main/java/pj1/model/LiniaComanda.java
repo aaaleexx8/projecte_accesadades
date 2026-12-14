@@ -1,48 +1,60 @@
 package pj1.model;
 
-public class LiniaComanda{
-private int id;
-private String nom;
-private double preu;
-private int stock;
+public class LiniaComanda {
+    private int id;
+    private int comandaId;
+    private int producteId;
+    private int quantitat;
+    private double preuUnitari;
 
-public LiniaComanda(int id, String nom, double preu, int stock) {
-    this.id = id;
-    this.nom = nom;
-    this.preu = preu;
-    this.stock = stock;
-}
+    public LiniaComanda() {
+    }
 
-public int getId() {
-    return id;
-}
+    public LiniaComanda(int id, int comandaId, int producteId, int quantitat, double preuUnitari) {
+        this.id = id;
+        this.comandaId = comandaId;
+        this.producteId = producteId;
+        this.quantitat = quantitat;
+        this.preuUnitari = preuUnitari;
+    }
 
-public String getNom() {
-    return nom;
-}
+    public int getId() {
+        return id;
+    }
 
-public double getPreu() {
-    return preu;
-}
+    public void setId(int id) {
+        this.id = id;
+    }
 
-public int getStock() {
-    return stock;
-}
+    public int getComandaId() {
+        return comandaId;
+    }
 
-public void setId(int id) {
-    this.id = id;
-}
+    public void setComandaId(int comandaId) {
+        this.comandaId = comandaId;
+    }
 
-public void setNom(String nom) {
-    this.nom = nom;
-}
+    public int getProducteId() {
+        return producteId;
+    }
 
-public void setPreu(double preu) {
-    this.preu = preu;
-}
+    public void setProducteId(int producteId) {
+        this.producteId = producteId;
+    }
 
-public void setStock(int stock) {
-    this.stock = stock;
-}
+    public int getQuantitat() {
+        return quantitat;
+    }
 
+    public void setQuantitat(int quantitat) {
+        this.quantitat = quantitat;
+    }
+
+    public double getPreuUnitari() {
+        return preuUnitari;
+    }
+
+    public void setPreuUnitari(double preuUnitari) {
+        this.preuUnitari = preuUnitari;
+    }
 }
